@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aziel's First Birthday Invitation</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="fl" viewBox="0 0 60 60"><g fill="#fff" stroke="#9bd3ff" stroke-width="1.5"><circle cx="30" cy="12" r="11"/><circle cx="48" cy="26" r="11"/><circle cx="41" cy="47" r="11"/><circle cx="19" cy="47" r="11"/><circle cx="12" cy="26" r="11"/></g><circle cx="30" cy="31" r="8" fill="#ffe38a"/></symbol></defs></svg>
+<div id="sky" aria-hidden="true"><div class="night"></div><div id="stars"></div><div id="clouds"><i class="cloud" style="top:12%;animation-delay:-5s"></i><i class="cloud" style="top:38%;animation-delay:-30s;scale:1.4"></i><i class="cloud" style="top:68%;animation-delay:-48s"></i></div><i class="shoot"></i></div>
+
+<div id="loader" class="scr ld" role="status"><div>
+<div class="gwrap"><span class="glow"><span class="bigstar"></span></span><span class="ring"></span><span class="gp" style="--x:-90px;--y:-60px"></span><span class="gp" style="--x:90px;--y:-50px"></span><span class="gp" style="--x:-70px;--y:70px"></span><span class="gp" style="--x:80px;--y:60px"></span></div>
+<p class="serif lt">PREPARING SOMETHING SPECIAL...</p></div>
+<svg class="fl sway" style="left:6%;bottom:6%"><use href="#fl"/></svg><svg class="fl sway" style="right:6%;bottom:12%"><use href="#fl"/></svg></div>
+
+<div id="envScreen" class="scr gone"><div>
+<p class="script sm">A LITTLE STAR IS TURNING ONE!</p>
+<button id="env" class="env" aria-label="Open your invitation"><span class="card serif"><b>You're invited!</b></span><span class="ebody"></span><span class="flap"></span><span class="seal"></span></button>
+<p class="serif" style="font-style:italic;color:#fff">"Someone special has a birthday to celebrate..."</p>
+<p class="open-t">OPEN YOUR INVITATION</p></div>
+<svg class="fl sway" style="left:5%;bottom:5%"><use href="#fl"/></svg><svg class="fl sway" style="right:5%;top:8%"><use href="#fl"/></svg></div>
+
+<div id="greet" class="scr gone" hidden><div class="glass panel"><h2 class="serif">WHO'S JOINING THE CELEBRATION?</h2>
+<label for="gn" class="sr">Your name</label><input id="gn" maxlength="40" placeholder="Your name" autocomplete="name">
+<div class="row"><button class="btn" id="gc">Continue</button><button class="btn ghost" id="gs">Skip</button></div></div></div>
+
+<main id="main" hidden>
+<section class="sec" id="inv"><div class="glass panel">
+<p id="hello" class="script rv" hidden></p>
+<h1 class="serif rv">YOU'RE INVITED!</h1>
+<div class="frame rv"><img data-img="main" alt="Aziel, the birthday boy" width="320" height="400"></div>
+<p class="rv">"Join us as we celebrate the first birthday of"</p>
+<h2 class="name serif rv" data-b="name"></h2>
+<p class="script rv big">"ONE YEAR OF LOVE, LAUGHTER, AND LITTLE BLESSINGS"</p>
+<p class="rv up strong" data-b="dateText"></p><p class="rv up strong" data-b="timeText"></p><p class="rv strong" data-b="venue"></p>
+<p class="rv up strong">DRESS CODE: <span data-b="dress"></span></p>
+<p class="rv">"We can't wait to celebrate this special milestone with you!"</p>
+<button class="btn rv" id="save">Save invitation as image</button></div></section>
+
+<section class="sec"><div class="glass panel"><h2 class="serif rv">COUNTDOWN</h2><div id="cd" class="cd rv"><div><b id="d">0</b>Days</div><div><b id="h">0</b>Hours</div><div><b id="m">0</b>Minutes</div><div><b id="s">0</b>Seconds</div></div></div></section>
+
+<section class="sec"><div class="glass panel"><h2 class="serif rv">WILL YOU BE JOINING US?</h2>
+<div class="row rv"><button class="btn rsvp" data-a="yes">YES, I'LL BE THERE!</button><button class="btn rsvp" data-a="no">SORRY, CAN'T MAKE IT.</button></div>
+<p id="rmsg" class="rv" role="status"></p></div></section>
+
+<section class="sec"><div class="glass panel wide"><p class="script rv">DRESS CODE</p><h2 class="serif rv">STITCH-THEMED OUTFIT</h2><p class="rv">"Let's make the celebration a little more colorful!"</p>
+<div class="outfits">
+<figure class="oc rv" tabindex="0"><svg viewBox="0 0 120 160" role="img" aria-label="Blue casual t-shirt and shorts"><path d="M35 20 55 14Q60 26 65 14L85 20 100 45 86 52 82 44V82H38V44L34 52 20 45Z" fill="#4fb3f6"/><circle cx="60" cy="58" r="8" fill="#ffe38a"/><path d="M38 84H82L86 128H64L60 104 56 128H34Z" fill="#1e4fa0"/></svg><figcaption>Blue casual set</figcaption></figure>
+<figure class="oc rv" tabindex="0" style="--i:1"><svg viewBox="0 0 120 160" role="img" aria-label="Light-blue shirt with navy pants"><path d="M35 20 52 14 60 28 68 14 85 20 100 48 86 54 82 46V86H38V46L34 54 20 48Z" fill="#a9dcff"/><path d="M60 28V86" stroke="#6bb6ee" stroke-width="2"/><circle cx="60" cy="44" r="2" fill="#1e4fa0"/><circle cx="60" cy="60" r="2" fill="#1e4fa0"/><path d="M38 88H82L84 150H64L60 112 56 150H36Z" fill="#0b2a5b"/></svg><figcaption>Light-blue shirt</figcaption></figure>
+<figure class="oc rv" tabindex="0" style="--i:2"><svg viewBox="0 0 120 160" role="img" aria-label="Cute blue dress"><path d="M46 14 50 28H70L74 14" fill="none" stroke="#1c6fd1" stroke-width="4"/><path d="M48 28H72L70 56 98 138H22L50 56Z" fill="#3d9be9"/><path d="M50 56H70" stroke="#ffe38a" stroke-width="5"/><circle cx="40" cy="122" r="4" fill="#fff"/><circle cx="64" cy="112" r="4" fill="#fff"/><circle cx="82" cy="126" r="4" fill="#fff"/></svg><figcaption>Blue dress</figcaption></figure>
+<figure class="oc rv" tabindex="0" style="--i:3"><svg viewBox="0 0 120 160" role="img" aria-label="Tropical shirt with blue details"><path d="M35 20 52 14 60 30 68 14 85 20 100 48 86 54 82 46V84H38V46L34 54 20 48Z" fill="#2d7fd1"/><circle cx="48" cy="50" r="5" fill="#fff"/><circle cx="72" cy="62" r="5" fill="#ffe38a"/><circle cx="52" cy="72" r="4" fill="#bfe7ff"/><path d="M38 86H82L86 126H64L60 104 56 126H34Z" fill="#cfeaff"/></svg><figcaption>Tropical blue</figcaption></figure>
+</div></div></section>
+
+<section class="sec"><div class="glass panel wide"><h2 class="serif rv">OUR LITTLE STAR</h2><div class="gal">
+<figure class="pol rv" style="--r:-4deg"><img data-img="g0" loading="lazy" alt="Aziel photo 2" width="300" height="300"></figure>
+<figure class="pol rv" style="--r:3deg;--i:1"><img data-img="g1" loading="lazy" alt="Aziel photo 3" width="300" height="300"></figure>
+<figure class="pol rv" style="--r:-2deg;--i:2"><img data-img="g2" loading="lazy" alt="Aziel photo 4" width="300" height="300"></figure></div></div></section>
+
+<section class="sec"><div class="glass panel">
+<h2 class="serif rv">ONE IS JUST THE BEGINNING!</h2><h2 class="serif rv name">HAPPY 1ST BIRTHDAY, AZIEL!</h2>
+<p class="rv">"A little celebration for our little star. 💙"</p>
+<div class="frame rv"><img data-img="main" loading="lazy" alt="Aziel smiling" width="320" height="400"></div>
+<p class="rv">"Thank you for being part of this special day. We can't wait to celebrate with you!"</p>
+<p class="rv script big">"P.S. Aziel can't wait to celebrate with you!"</p></div></section>
+
+<section class="sec" id="thanks" hidden><div class="glass panel"><h2 class="serif rv">THANK YOU FOR CELEBRATING WITH US!</h2><p class="rv">"Your presence made Aziel's first birthday even more special."</p></div></section>
+</main>
+
+<div id="toast" role="status"></div><canvas id="cf" aria-hidden="true"></canvas>
+<script src="script.js"></script></body></html>
