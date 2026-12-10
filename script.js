@@ -9,7 +9,7 @@ const CONFIG = {
   mainPhoto: "assets/images/image 1.png",
   gallery: ["assets/images/image 2.png", "assets/images/image 3.png", "assets/images/image 4.png"],
   music: "assets/audio/love.mp3",
-  rsvpEndpoint: "", // e.g. a Formspree URL. Empty = RSVP shows "unavailable"
+  rsvpEndpoint: "https://formspree.io/f/moewjzew", // e.g. a Formspree URL. Empty = RSVP shows "unavailable"
   thankYou: { enabled: false, onlyAfterEvent: true } // set enabled:true after the party
 };
 /* ========= END OF SETTINGS ========= */
