@@ -4,7 +4,7 @@ const CONFIG = {
   dateText: "December 19, 2026",
   timeText: "10:00 AM",
   venue: "McDonald's Tunasan, Muntinlupa City",
-  dress: "Stitch-themed outfit",
+  dress: "Hawaiian-themed outfit",
   eventStart: "2026-12-19T10:00:00+08:00", // Philippine time (UTC+8)
   mainPhoto: "assets/images/image 1.png",
   gallery: ["assets/images/image 2.png", "assets/images/image 3.png", "assets/images/image 4.png"],
